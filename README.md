@@ -1,8 +1,8 @@
 ![Mosaico Humano de la Empresa: fuerza laboral y brechas salariales 2000–2021](assets/portada.svg)
 
-[![Tableau](https://img.shields.io/badge/Tableau-Story-0B6B73?style=flat-square&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/noelia.soto/viz/ProyectoFinal_SotoNoelia/Historia1)
-[![Estado](https://img.shields.io/badge/estado-terminado-13212B?style=flat-square)](#)
-[![Portfolio](https://img.shields.io/badge/ver_en_el_portfolio-DDEFEC?style=flat-square)](https://soto-noelia.github.io/proyecto-tableau.html)
+[![Tableau](https://img.shields.io/badge/Tableau-Story-2F5249?style=flat-square&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/noelia.soto/viz/ProyectoFinal_SotoNoelia/Historia1)
+[![Estado](https://img.shields.io/badge/estado-terminado-1E2A27?style=flat-square)](#)
+[![Portfolio](https://img.shields.io/badge/ver_en_el_portfolio-E8B4B0?style=flat-square)](https://soto-noelia.github.io/proyecto-tableau.html)
 
 **Narrativa visual en Tableau Story sobre la fuerza laboral de una empresa: cuántas personas hay, cómo se distribuyen y cómo varía el salario anual entre 2000 y 2021.**
 
